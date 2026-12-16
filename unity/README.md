@@ -3,6 +3,11 @@
 
 This example demonstrates how to work with the Emotiv Cortex Service (Cortex) and Emotiv Embedded Library in Unity, supporting Desktop (Windows/macOS), Android, and iOS platforms.
 
+> [!NOTE]
+> Cortex API v5 (beta) is available as a unity plugin. Check it out:
+> * Download Cortex Unity Plugin v5: https://github.com/Emotiv/unity-plugin-v5/releases.
+> * Manual for Cortex API v5: https://emotiv.gitbook.io/cortex-api-v5
+
 ## Platform Support, Requirements & Prerequisites
 
 - **Desktop (Windows/macOS):**
